@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuel's Family Table | Sudanese Home Cooking</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-gold: #d4af37;
+            --deep-wood: #5d4037;
+            --parchment: #f9f4e8;
+            --accent-red: #8d2323;
+            --text-dark: #2c1e1a;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background-color: var(--parchment); color: var(--text-dark); line-height: 1.6; }
+        
+        header {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1541518763531-4430e53fd37d?auto=format&fit=crop&w=1000') center/cover;
+            height: 40vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; color: white; border-bottom: 8px solid var(--primary-gold);
+        }
+
+        .logo-area h1 { font-family: 'Playfair Display', serif; font-size: 2.5rem; }
+        nav { background: var(--deep-wood); padding: 15px; position: sticky; top: 0; z-index: 1000; display: flex; justify-content: center; gap: 15px; overflow-x: auto; }
+        nav a { color: white; text-decoration: none; font-weight: 600; font-size: 0.8rem; text-transform: uppercase; white-space: nowrap; }
+
+        .container { max-width: 1000px; margin: 20px auto; padding: 0 20px; }
+        .section-title { text-align: center; font-family: 'Playfair Display', serif; font-size: 2rem; margin: 40px 0 20px; color: var(--deep-wood); border-bottom: 2px solid var(--primary-gold); width: 100%; }
+
+        .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .menu-item { background: white; padding: 20px; border-radius: 8px; border-left: 4px solid var(--primary-gold); box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .item-header { display: flex; justify-content: space-between; font-weight: 700; color: var(--accent-red); margin-bottom: 5px; }
+        .item-desc { font-size: 0.85rem; color: #555; }
+
+        .catering-card { background: #fff; border: 2px dashed var(--primary-gold); padding: 20px; margin-bottom: 20px; border-radius: 10px; }
+        .price-tag { color: var(--deep-wood); font-weight: bold; }
+
+        footer { background: #2c1e1a; color: white; padding: 40px 20px; text-align: center; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-area">
+            <h1>Nuel's Family Table</h1>
+            <p>Sudanese Home Cooking Made With Love</p>
+        </div>
+    </header>
+
+    <nav>
+        <a href="#starters">Starters</a>
+        <a href="#specials">Specials</a>
+        <a href="#stews">Staples</a>
+        <a href="#catering">Catering</a>
+    </nav>
+
+    <div class="container">
+        
+        <h2 class="section-title" id="starters">Starter Menu</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div class="item-header"><span>Ful Medames</span><span>$15</span></div>
+                <p class="item-desc">Slow-cooked fava beans with garlic, cumin & lemon. Served with warm flatbread.</p>
+            </div>
+            <div class="menu-item">
+                <div class="item-header"><span>Lamb or Beef Mullah</span><span>$13</span></div>
+                <p class="item-desc">Tender greens cooked with seasoned lamb or beef.</p>
+            </div>
+            <div class="menu-item">
+                <div class="item-header"><span>Asida w/ Meat Sauce</span><span>$24</span></div>
+                <p class="item-desc">Traditional Sudanese porridge served with a hearty savory sauce.</p>
+            </div>
+        </div>
+
+        <h2 class="section-title" id="specials">Nuel's Specials</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div class="item-header"><span>Sudanese Shish Kabob</span><span>$28</span></div>
+                <p class="item-desc">Sautéed marinated beef and bell pepper skewers with cardamom and cinnamon.</p>
+            </div>
+            <div class="menu-item">
+                <div class="item-header"><span>Spiced Nile Perch</span><span>$25</span></div>
+                <p class="item-desc">Grilled fillet marinated in garlic, coriander, and turmeric. Served with Gurasa bread.</p>
+            </div>
+            <div class="menu-item">
+                <div class="item-header"><span>Molokhia Feast</span><span>$22</span></div>
+                <p class="item-desc">Fragrant green jute leaf stew with whole lamb shank and Basmati rice.</p>
+            </div>
+        </div>
+
+        <h2 class="section-title" id="catering">Catering & Large Events</h2>
+        <div class="catering-card">
+            <div class="item-header"><span>The Village Gathering Pack</span><span>$450</span></div>
+            <p class="item-desc">Serves a large group. Includes: 1 Full Chicken Tagine Tray, 1 Full Mullah Tray, 2 Salata Trays, 3 Dozen Zalabiya, 2 Gallons Karkade.</p>
+        </div>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div class="item-header"><span>Chicken Tagine (Full Tray)</span><span>$120</span></div>
+                <p class="item-desc">Serves 10-15. Stewed with tender okra and aromatic spices.</p>
+            </div>
+            <div class="menu-item">
+                <div class="item-header"><span>Ta'amiya Platter (50 pcs)</span><span>$95</span></div>
+                <p class="item-desc">Crispy fava bean patties. Perfect for mingling.</p>
+            </div>
+            <div class="menu-item">
+                <div class="item-header"><span>Karkade (Gallon)</span><span>$25</span></div>
+                <p class="item-desc">Chilled, lightly sweetened hibiscus drink served in insulated dispensers.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <h3>How to Order</h3>
+        <p>Call: (320) 217-3955</p>
+        <p>Email: emmamodi551@gmail.com</p>
+        <p style="margin-top:20px; font-size: 0.7rem;">Catering requires 48 hours notice.</p>
+    </footer>
+
+</body>
+</html>
+
